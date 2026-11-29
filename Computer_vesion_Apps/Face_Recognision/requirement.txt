@@ -1,0 +1,4 @@
+streamlit
+OpenCV-python
+numpy
+pillow
